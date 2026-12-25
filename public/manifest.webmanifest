@@ -1,0 +1,12 @@
+{
+  "name": "Money Split",
+  "short_name": "Money Split",
+  "description": "إدارة الدخل والمصروفات وتقسيم الأموال",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "orientation": "portrait-primary"
+}
