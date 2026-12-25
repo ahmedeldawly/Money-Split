@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0b1120;
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+@media (max-width: 767px) {
+  main {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+  }
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #111827 !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .report-print-area,
+  .report-print-area * {
+    visibility: visible;
+  }
+
+  .report-print-area {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    background: #fff;
+    color: #111827;
+  }
+
+  .report-print-area .print-button,
+  .report-print-area nav,
+  .report-print-area button {
+    display: none !important;
+  }
+
+  .report-print-area > div {
+    break-inside: avoid;
+  }
+
+  .report-print-area [class*="bg-"] {
+    background: #fff !important;
+  }
+
+  .report-print-area [class*="text-slate"],
+  .report-print-area [class*="text-indigo"],
+  .report-print-area [class*="text-emerald"],
+  .report-print-area [class*="text-pink"] {
+    color: #111827 !important;
+  }
+
+  .report-print-area [class*="border"] {
+    border-color: #d1d5db !important;
+  }
+}
