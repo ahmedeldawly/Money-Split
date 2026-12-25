@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1076144532138",
+    "project_id": "money-split-b226a",
+    "storage_bucket": "money-split-b226a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076144532138:android:5482d77fb0a699ec0d7ed3",
+        "android_client_info": {
+          "package_name": "money.split_apk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1076144532138-p7vpqpuok29ag81f00utlaj3ig6gk3fv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5aZXHWW-2TJD4TYYWcFxh-qGerS3E7NI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1076144532138-p7vpqpuok29ag81f00utlaj3ig6gk3fv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
